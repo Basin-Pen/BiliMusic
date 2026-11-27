@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.bilimusic.app",
+    "restype": "quick_app",
+    "name": "BiliMusic",
+    "description": "在米表上听b站音乐？！",
+    "preview": [
+      "media/redmi_watch-2026-11-27-20-35-12.png",
+      "media/redmi_watch-2026-11-27-21-21-54.png",
+      "media/redmi_watch-2026-11-27-21-29-05.png",
+      "media/redmi_watch-2026-11-27-22-08-51.png"
+    ],
+    "icon": "media/icon-original-192.png",
+    "cover": "media/cover-3x2.png",
+    "author": [
+      {
+        "name": "BasinPen",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0",
+      "file_name": "downloads/BiliMusic-JSC-verified.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.0",
+      "file_name": "downloads/BiliMusic-JSC-verified.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.0",
+      "file_name": "downloads/BiliMusic-JSC-verified.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
